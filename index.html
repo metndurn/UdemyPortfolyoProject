@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udemy Portfolyo Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Formu -->
+    <header class="navbar">
+        <div class="logo">Metin Duran</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="darkModeToggle" class="dark-mode-btn">Dark Mode</button>
+    </header>
+    <section class="about-section">
+        <div class="about-content">
+            <img src="img/sld1.jpg" alt="profil picture" class="about-image" />
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>Merhaba Ben Metin Duran Kendince Yazılımı Tek Başına Alaylı Şekilde Öğrenmeye Çalışan Bir Junior Developer Adayıyım Aynı Zamanda Kendimi Geliştirmek Adına Bu Tarz Uygulamalar Yapıyorum..</p>
+                <h3>Yeteneklerim</h3>
+                <ul class="skills-list">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>C#</li>
+                    <li>.Net Core Mvc</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+<!-- Projelerim Formu -->
+    <section class="projects-section">
+        <h2 class="section-title">Projelerim</h2>
+        <div class="search-container">
+            <input type="text" id="projectSearch" placeholder="Projeleri Ara...">
+        </div>
+
+        <div class="project-container">
+            <div class="project-card">
+                <img src="img/sld2.png" alt="Hava durumu görseli">
+                <h3>Hava Durumu Uygulaması</h3>
+                <p>Bu uygulama Html , Css ve JavaScript ile hava durumu bilgilerini kolayca öğrenebilirsiniz.</p>
+            </div>
+       
+            <div class="project-card">
+                <img src="img/sld3.png" alt="Quiz görseli">
+                <h3>Quiz Uygulaması</h3>
+                <p>Bu uygulama Html , Css ve JavaScript İle Quiz Uygulaması Geliştirdim.</p>
+            </div>
+
+            <div class="project-card">
+                <img src="img/sld4.jpg" alt="To Do List görseli">
+                <h3>To Do List Uygulaması</h3>
+                <p>Bu uygulama Html , Css ve JavaScript İle To Do List Uygulaması Geliştirdim.</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Yeteneklerim Formu -->
+    <section id="skills">
+        <h2>Yeteneklerim</h2>
+        <div class="skill">
+            <span>C#</span>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width:85%">85%</div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>.Net Core Mvc</span>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width:60%">60%</div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>JavaScript</span>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width:55%">55%</div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>HTML</span>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width:50%">50%</div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>Css</span>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width:45%">45%</div>
+            </div>
+        </div>
+    </section>
+
+<!-- İletişim Formu -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <h2>İletişim</h2>
+            <form class="contact-form">
+                <label for="name">Adınız</label>
+                <input type="text" id="name" name="name" placeholder="Adınız">
+            
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="E-mail">
+            
+                <label for="message">Mesajınız</label>
+                <textarea id="message" name="message" rows="5" placeholder="Mesajınız"></textarea>
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+    </section>
+
+    <button id="ScrollToTopBtn">Yukarı Çık</button>
+
+    <!-- Footer Formu -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Metin Duran. Tüm hakları saklıdır.</p>
+            <div class="social-icons">
+                <a href="" target="_blank">Udemy</a>
+                <a href="" target="_blank">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
